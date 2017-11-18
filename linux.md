@@ -1,4 +1,4 @@
-## to run a gui app the from terminal
+## To run a gui app the from terminal
 
 run kate while removing log
 ```kate filename 2>/dev/null```
@@ -24,40 +24,42 @@ will create a sysmlink or copy to
 ## To edit the common directories: desktop, documents, downloads...
 $HOME/.config/user-dirs.dirs
 
-------------------------------
-SSH
-
+## install ssh
+```
 sudo apt-get install openssh-server
 sudo service ssh status
-
+```
 change config
-sudo nano /etc/ssh/sshd_config
+```sudo nano /etc/ssh/sshd_config```
 
 restart the service
-sudo service ssh restart
+```sudo service ssh restart```
 
 configure the firewall to enable ssh
 https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands
-sudo ufw allow from 192.168.0.0/24 to any port 22
+```sudo ufw allow from 192.168.0.0/24 to any port 22```
 
-------------------------------
+## to get my ip address
+
 get private IP
+```
 ip addr show
 hostname -I
+```
 
-------------------------------
 get public IP
-dig +short myip.opendns.com @resolver1.opendns.com
+```dig +short myip.opendns.com @resolver1.opendns.com```
 
-------------------------------
-xdrp
+## xdrp: remote connection from windows
 
 1. install a windowing system compatible with xdrp: xubuntu-desktop
+```
 sudo apt install aptitude
 sudo aptitude update && sudo aptitude install xubuntu-desktop
+```
 
 2. install xrdp
-sudo apt-get install xrdp
+```sudo apt-get install xrdp```
 
 
 
