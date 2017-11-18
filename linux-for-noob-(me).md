@@ -5,7 +5,7 @@ run kate and continue using the same terminal: `kate filename 2>/dev/null &`
 
 ## To set 2560x1440 resolution
 
-1. create file set2560x1440 with content:
+#### 1. create file set2560x1440 with content:
 ```
 #!/bin/sh
 xrandr --newmode 2560x1440R 241.50 2560 2608 2640 2720 1440 1443 1448 1481 +hsync -vsync
@@ -13,7 +13,7 @@ xrandr --addmode HDMI-2 2560x1440R
 xrandr --output HDMI-2 --mode 2560x1440R
 ```
 
-2. register this file to run on session startup
+#### 2. register this file to run on session startup
 
 alt + space : system > startup and shutdown > autostart > Add script... ><br>
 will create a sysmlink or copy to`/home/guillaume/.config/autostart-scripts/set2560x1440`
@@ -29,9 +29,9 @@ change config: `sudo nano /etc/ssh/sshd_config`
 
 restart the service: `sudo service ssh restart`
 
-configure the firewall to enable ssh
-https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands
-```sudo ufw allow from 192.168.0.0/24 to any port 22```
+configure the firewall to enable ssh<br>
+https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands<br>
+`sudo ufw allow from 192.168.0.0/24 to any port 22`
 
 ## to get my ip address
 
