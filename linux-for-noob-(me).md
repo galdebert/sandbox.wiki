@@ -44,15 +44,13 @@ ip addr show
 hostname -I
 ```
 
-get public IP
-```dig +short myip.opendns.com @resolver1.opendns.com```
+get public IP: `dig +short myip.opendns.com @resolver1.opendns.com`
 
 ## xdrp: remote connection from windows
 
-1. install a windowing system compatible with xdrp: xubuntu-desktop
+1. install a windowing system compatible with xdrp: xubuntu-desktop:<br>
 `sudo apt install aptitude`<br>
 `sudo aptitude update && sudo aptitude install xubuntu-desktop`
 
-
 2. install xrdp
-```sudo apt-get install xrdp```
+`sudo apt-get install xrdp`
