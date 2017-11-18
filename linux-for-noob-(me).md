@@ -19,18 +19,15 @@ alt + space : system > startup and shutdown > autostart > Add script... ><br>
 will create a sysmlink or copy to`/home/guillaume/.config/autostart-scripts/set2560x1440`
 
 ## To edit the common directories: desktop, documents, downloads...
-$HOME/.config/user-dirs.dirs
+`$HOME/.config/user-dirs.dirs`
 
 ## install ssh
-```
-sudo apt-get install openssh-server
-sudo service ssh status
-```
-change config
-```sudo nano /etc/ssh/sshd_config```
+`sudo apt-get install openssh-server`<br>
+`sudo service ssh status`
 
-restart the service
-```sudo service ssh restart```
+change config: `sudo nano /etc/ssh/sshd_config`
+
+restart the service: `sudo service ssh restart`
 
 configure the firewall to enable ssh
 https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands
@@ -38,11 +35,9 @@ https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-
 
 ## to get my ip address
 
-get private IP
-```
-ip addr show
-hostname -I
-```
+get private IP<br>
+`ip addr show`<br>
+`hostname -I`<br>
 
 get public IP: `dig +short myip.opendns.com @resolver1.opendns.com`
 
@@ -52,5 +47,4 @@ get public IP: `dig +short myip.opendns.com @resolver1.opendns.com`
 `sudo apt install aptitude`<br>
 `sudo aptitude update && sudo aptitude install xubuntu-desktop`
 
-2. install xrdp
-`sudo apt-get install xrdp`
+2. install xrdp: `sudo apt-get install xrdp`
