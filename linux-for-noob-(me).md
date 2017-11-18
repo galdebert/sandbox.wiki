@@ -53,7 +53,7 @@ get public IP
 ## xdrp: remote connection from windows
 
 1. install a windowing system compatible with xdrp: xubuntu-desktop
-`sudo apt install aptitude`
+`sudo apt install aptitude`<br>
 `sudo aptitude update && sudo aptitude install xubuntu-desktop`
 
 
