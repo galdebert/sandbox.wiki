@@ -1,10 +1,7 @@
 ## To run a gui app the from terminal
 
-run kate while removing log
-```kate filename 2>/dev/null```
-
-run kate and continue using the same terminal
-```kate filename 2>/dev/null &```
+run kate while removing log: `kate filename 2>/dev/null`
+run kate and continue using the same terminal: `kate filename 2>/dev/null &`
 
 ## To set 2560x1440 resolution
 
@@ -17,9 +14,9 @@ xrandr --output HDMI-2 --mode 2560x1440R
 ```
 
 2. register this file to run on session startup
-alt + space : system > startup and shutdown > autostart > Add script... > 
-will create a sysmlink or copy to
-/home/guillaume/.config/autostart-scripts/set2560x1440
+
+alt + space : system > startup and shutdown > autostart > Add script... ><br>
+will create a sysmlink or copy to`/home/guillaume/.config/autostart-scripts/set2560x1440`
 
 ## To edit the common directories: desktop, documents, downloads...
 $HOME/.config/user-dirs.dirs
